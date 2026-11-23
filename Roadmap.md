@@ -28,6 +28,20 @@ Source of truth: [`docs/REVIEW_FIXES.md`](https://github.com/1mos-droid/vm-os/bl
 - [ ] ✅ **Verified boot**: dm-verity root, signed UEFI path, TPM measurement
 - [ ] 🔄 **A/B updates** with automatic fallback
 
+## 🛰️ Research assurance (NASA tools)
+
+- [ ] 📜 Write the isolation rules in **FRET** (NAT never reaches your LAN, RAM limit holds, captures stay under 256 MiB, crosvm never runs as root)
+- [ ] 🧮 Generate runtime monitors with **Ogma + Copilot** and run them in the daemon; a violation stops the Space
+- [ ] 🚨 Show monitor alerts in VM Studio and the shell
+- [ ] 🔬 **IKOS** static analysis of minijail in CI
+- [ ] 📈 Export per-Space telemetry; an Analysis Space with **Open MCT** and **Telemanom** anomaly detection
+
+## 🧪 Science Lab Space
+
+- [ ] A guest template with Jupyter, NumPy/SciPy/SymPy, Matplotlib, **GMAT**, **OpenMDAO**, **CEA** and **WorldWind**
+- [ ] Opt-in NASA simulators (**Trick**, **42**, **OpenVSP**, **Kamodo**), downloaded at build time because they use NASA's own licence
+- [ ] A "Science Lab" card in the Template Store
+
 ## 🌅 Later
 
 - [ ] 🎨 Signed catalog of themes and app templates
